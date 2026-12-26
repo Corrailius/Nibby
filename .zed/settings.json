@@ -1,0 +1,12 @@
+{
+  "indent_guides": {
+    "background_coloring": "indent_aware",
+    "coloring": "indent_aware"
+  },
+  "terminal": {
+    "working_directory": "current_file_directory",
+    "shell": {
+      "program": "powershell.exe"
+    }
+  }
+}
